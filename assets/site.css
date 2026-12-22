@@ -170,7 +170,6 @@ h1 .glyph, .glyph-slot { vertical-align: top; }
 .plate { margin: 0; }
 .plate img { display: block; width: 100%; height: auto; background: var(--rule); }
 .plate figcaption { color: var(--muted); margin-top: .7rem; }
-.plate figcaption span { color: var(--ink); margin-right: .9em; }
 
 .plate--small { max-width: 26rem; margin-top: .6rem; }
 .row--fig .plate--small { grid-column: 2; }
