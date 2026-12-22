@@ -130,7 +130,7 @@ h1 .glyph, .glyph-slot { vertical-align: top; }
 .lockup .word + .word { margin-left: .22em; }
 .lockup .zh {
   font-family: "QT Name Woodblock", "Songti SC", "Noto Serif SC", serif;
-  font-size: .4em; line-height: 1; margin-bottom: .43em; letter-spacing: .04em;
+  font-size: .48em; line-height: 1; margin-bottom: .358em; letter-spacing: .04em;
 }
 .lockup .lat { line-height: 1; }
 
