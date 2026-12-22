@@ -107,6 +107,32 @@ h1 {
 }
 .glyph svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .glyph path { fill: currentColor; }
+h1 .glyph, .glyph-slot { vertical-align: top; }
+.glyph-slot { display: inline-block; width: .42em; height: .42em; margin-left: .06em; }
+
+/* With JS the star leaves the heading and travels, as you scroll, to the figure in Fig. 1 (site.js). */
+.cover { position: relative; }
+.glyph.is-flying {
+  position: absolute; left: 0; top: 0; z-index: 2;
+  margin: 0;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+/* ---------- name: big Q bottom-aligned with the descenders; Chinese glossed above the romanisation ---------- */
+
+@font-face { font-family: "QT Name Woodblock"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/qt-name-woodblock.woff2") format("woff2"); }   /* 童卿峰 only: a subset of Qiji 齊伋體 */
+.lockup { display: inline-flex; align-items: last baseline; line-height: 1; font-size: .82em; vertical-align: bottom; }
+/* Q at 1.75x, lifted by 0.215 * (1.75 - 1) em so its tail ends where the descender of g ends */
+.lockup .cap { font-size: 1.75em; line-height: 1; position: relative; top: calc(-0.16125em / 1.75); margin-right: .01em; }
+.lockup .word { display: inline-flex; flex-direction: column; align-items: flex-end; }
+.lockup .word + .word { margin-left: .22em; }
+.lockup .zh {
+  font-family: "QT Name Woodblock", "Songti SC", "Noto Serif SC", serif;
+  font-size: .4em; line-height: 1; margin-bottom: .43em; letter-spacing: .04em;
+}
+.lockup .lat { line-height: 1; }
 
 .lede {
   font: 400 clamp(1.3rem, 2vw, 1.7rem)/1.38 var(--display);
@@ -122,7 +148,7 @@ h1 {
 /* ---------- cover: hero text laid over the Tromsø photo (wide screens) ---------- */
 
 @media (min-width: 900px) {
-  .cover { position: relative; margin-top: clamp(28px, 3vw, 44px); }
+  .cover { margin-top: clamp(28px, 3vw, 44px); }
   .cover .hero {
     position: absolute;
     top: 0; left: 0; z-index: 1;
